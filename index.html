@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll The Dice</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Borel&family=Mansalva&family=Megrim&family=Orbitron:wght@400..900&family=Turret+Road:wght@200;300;400;500;700;800&display=swap');
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="diceWrapper">
+            <img src="images/1.png" alt="" id="die-1">
+            <img src="images/2.png" alt="" id="die-2">
+        </div>
+
+        <div class="textarea">
+            <p id="totalcount">Dice Value is : </p>
+            <button onclick="roll()" id="submit">Roll the Dice</button>
+        </div>
+    </div>
+
+    <script src="logic.js"></script>
+</body>
+
+</html>

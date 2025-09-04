@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Borel", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient( rgb(255, 42, 42)) 0 100% no-repeat;
+    background-size: 100% 50%;
+}
+
+.container{
+    width: 400px;
+    height: 350px;
+    padding: 50px;
+    border: 2px solid black;
+    border-radius: 20px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 10px 10px 10px rgb(0, 0, 0);
+    
+}
+
+.diceWrapper{
+    display: flex;
+    justify-content: space-around;
+}
+
+.diceWrapper #die-1, #die-2{
+    width: 90px;
+    margin: 0 30px 0 30px;
+}
+
+.textarea{
+    display: grid;
+    justify-items: center;
+}
+
+#totalcount{
+    margin-top: 30px;
+    font-size: 25px;
+    
+}
+
+#submit{
+    margin-top: 25px;
+    width: 120px;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    background-color: brown;
+    color: white;
+    cursor: pointer;
+    padding-top: 12px;
+}
+
+.roll{
+    animation: shake 0.5s infinite;
+}
+
+@keyframes shake{
+    0%{
+        transform: rotate(8deg);
+    }
+    50%{
+        transform: rotate(-8deg);
+    }
+    100%{
+        transform: rotate(8deg);
+    }
+}
+
+
+
+
+
+
